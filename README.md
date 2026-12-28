@@ -4,12 +4,16 @@ A frontend travel companion web application that brings destination insights, di
 
 **Live Demo:** https://mariamashraf-fs.github.io/Wanderlust-App/
 
+## Demo
+
+https://github.com/user-attachments/assets/d03e3426-e376-4d4e-bfff-c6b928acd4ce
+
 ---
 
 ## Features
 
 ### 1. Dashboard View
-- Select from **90+ countries**, choose a city, and pick a travel year.
+- Select from **204 countries**, choose a city, and pick a travel year.
 - Displays quick **stats cards** and detailed country information (flag, official name, capital, population, area, continent, local clock, calling code, driving side, week start, currency, languages, and neighboring countries).
 - Click any **neighboring country** badge to jump straight to its details.
 
@@ -41,6 +45,7 @@ All discovery views dynamically update based on the selected destination:
   - [Ticketmaster Discovery API](https://developer.ticketmaster.com/) (Events)
   - [ExchangeRate-API](https://www.exchangerate-api.com/) (Currency Conversion)
   - [Sunrise-Sunset API](https://sunrise-sunset.org/) (Sun Times)
+- **Font Awesome 6** icons and **Google Fonts** (Poppins / Inter)
 - **Browser LocalStorage** for saving user plans
 - **GitHub Pages** for deployment
 
